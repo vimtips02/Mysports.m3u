@@ -1,0 +1,82 @@
+#EXTM3U
+
+#EXTINF:-1 group-title="LIVE SPORTS" tvg-logo="https://i.postimg.cc/prg8sRhM/20260604-101842.jpg",FIFA World Cup 2026
+https://premierleagpl23.akamaized.net/hls/live/2107108/tapmad-P2s6L_FiN@L-UrU/level_0.m3u8
+
+#EXTINF:-1 group-title="LIVE SPORTS" tvg-logo="https://i.postimg.cc/prg8sRhM/20260604-101842.jpg",FIFA World Cup 2026
+https://andro.226503.xyz/checklist/androstreamlivebs4.m3u8
+
+#EXTINF:-1 group-title="LIVE SPORTS" tvg-logo="https://i.postimg.cc/Kjf01KRG/20260604-090015.jpg",FIFA World Cup 2026 🅱️
+http://172.16.29.2:8090/hls/tsportshd.m3u8
+
+#EXTINF:-1 group-title="LIVE SPORTS" tvg-logo="https://i.postimg.cc/Kjf01KRG/20260604-090015.jpg",FIFA World Cup 2026 🅱️
+http://103.158.133.62:8080/live/index.m3u8
+
+#EXTINF:-1 group-title="LIVE SPORTS" tvg-logo="https://i.postimg.cc/prg8sRhM/20260604-101842.jpg",FIFA World Cup 2026
+https://pull.niues.live/live/stream-387694_lsd.m3u8?auth_key=1781202440-0-0-bc8f7a26c679403a942928f256162e5b
+
+#EXTINF:-1 group-title="LIVE SPORTS" tvg-logo="https://i.postimg.cc/wBqS8gCh/20260605-180409.jpg",FIFA World Cup 2026
+https://owrcovcrpy.gpcdn.net/bpk-tv/1702/output/1702-audio_113322_eng=113200-video=2202800.m3u8
+
+#EXTINF:-1 group-title="LIVE SPORTS" tvg-logo="https://i.postimg.cc/zDhztvXN/20260604-143226.jpg",FIFA World Cup 2026 🇦🇷 [Coming]
+https://owrcovcrpy.gpcdn.net/bpk-tv/1709/output/index.m3u8
+
+#EXTINF:-1 group-title="LIVE SPORTS" tvg-logo="https://i.postimg.cc/FsYZ5bSM/20260604-140714.jpg",FIFA World Cup 2026 🇧🇷 [Coming]
+https://dfr80qz435crc.cloudfront.net/MNOP/Amagi/Caze/Caze_TV_BR/1080p-vtt/index.m3u8
+
+#EXTINF:-1 group-title="LIVE SPORTS" tvg-logo="https://i.postimg.cc/QNYVBCNw/20260604-154446.jpg",FIFA World Cup 2026 🇮🇳 [Coming]
+http://66.102.126.10:8000/play/a076/index.m3u8
+
+#EXTINF:-1 group-title="LIVE SPORTS" tvg-logo="https://i.postimg.cc/MTvHtJdm/20260604-155212.jpg",FIFA World Cup 2026 🇮🇳 [Coming]
+http://66.102.126.10:8000/play/a022/index.m3u8
+
+#EXTINF:-1 tvg-name="STAR SPORTS 2" tvg-logo="http://172.16.29.28/images/starsports2.png" group-title="Sports",STAR SPORTS 2 📺
+http://172.16.29.2:8090/hls/StarSports2HD.m3u8
+
+#EXTINF:1 tvg-logo="http://103.175.242.10/assets/images/Tsports1735735587.png" group-title="Sports",T Sports 📺
+http://198.195.239.50:8095/Tsports/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-name="T SPORTS" tvg-logo="http://172.16.29.28/images/TSports.jpg" group-title="Sports",T SPORTS 📺
+http://172.16.29.2:8090/hls/tsportshd.m3u8
+
+#EXTINF:-1 group-title="Sports",T Sports HD 📺
+http://172.16.29.3:8090/hls/tsportshd.m3u8
+
+#EXTINF:-1 tvg-name="A SPORTS" tvg-logo="http://172.16.29.28/images/ptvsports.png" group-title="Sports",A SPORTS 📺
+http://172.16.29.2:8090/hls/ASportsHD.m3u8
+
+#EXTINF:-1 tvg-name="STAR SPORTS SELECT" tvg-logo="http://172.16.29.28/images/starsportsselect1.png" group-title="Sports",STAR SPORTS SELECT 📺
+http://172.16.29.2:8090/hls/StarSportsSelect1HD.m3u8
+
+#EXTINF:-1 tvg-name="STAR SPORTS SELECT 2" tvg-logo="http://172.16.29.28/images/starsportsselect2hd.png" group-title="Sports",STAR SPORTS SELECT 2 📺
+http://172.16.29.2:8090/hls/StarSportsSelect2HD.m3u8
+
+#EXTINF:-1 tvg-name="STAR SPORTS " tvg-logo="http://172.16.29.28/images/ptvsports.png" group-title="Sports",STAR SPORTS 📺
+http://172.16.29.2:8090/hls/StarSportsHindi2HD.m3u8
+
+#EXTINF:-1 tvg-name="STAR SPORTS 1" tvg-logo="http://172.16.29.28/images/ptvsports.png" group-title="Sports",STAR SPORTS 1 📺
+http://172.16.29.2:8090/hls/StarSports1HD.m3u8
+
+#EXTINF:-1 group-title="Sports",Star Sport Hindi
+http://103.175.73.12:8080/live/151/151_0.m3u8
+
+#EXTINF:-1 tvg-name="STAR SPORTS 1" tvg-logo="http://172.16.29.28/images/starsports1.png" group-title="Sports",Sony Ten 5 HD 📺
+http://172.16.29.2:8090/hls/SonyTen5HD.m3u8
+
+#EXTINF:-1 tvg-name="SONY TEN 2" tvg-logo="http://172.16.29.28/images/sony-ten-2.png" group-title="Sports",SONY TEN 2 📺
+http://172.16.29.2:8090/hls/SonyTen2hd.m3u8
+
+#EXTINF:-1 tvg-name="SONY TEN 3" tvg-logo="http://172.16.29.28/images/sony-ten-3.png" group-title="Sports",SONY TEN 3 📺
+http://172.16.29.2:8090/hls/SonyTen3hd.m3u8
+
+#EXTINF:-1 tvg-name="EUROSPORTS" tvg-logo="http://172.16.29.28/images/eurosport.png" group-title="Sports",EUROSPORTS 📺
+http://172.16.29.2:8090/hls/eurosportshd.m3u8
+
+#EXTINF:-1 tvg-name="DD SPORTS" tvg-logo="http://172.16.29.28/images/sony-ten-1.png" group-title="Sports",DD SPORTS 📺
+http://172.16.29.2:8090/hls/ddsports.m3u8
+
+#EXTINF:-1 tvg-name="WORLD FREE SPORTS" tvg-logo="http://172.16.29.28/images/sony-ten-1.png" group-title="Sports",WORLD FREE SPORTS 📺
+http://172.16.29.2:8090/hls/WorldofFreeSports.m3u8
+
+#EXTINF:-1 group-title="Sports",PTV Sports HD 📺
+http://172.16.29.3:8090/hls/ptvsportshd.m3u8
